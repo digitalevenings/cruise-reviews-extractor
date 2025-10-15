@@ -1,0 +1,24 @@
+{
+  "name": "cruise-reviews-extractor",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "scrape": "node scrape-all-ships.js",
+    "scrape:clean": "node scrape-all-ships.js --clean-cache",
+    "scrape:csv": "node scrape-all-ships.js --format=csv",
+    "scrape:csv:clean": "node scrape-all-ships.js --format=csv --clean-cache"
+  },
+  "keywords": [
+    "scraper",
+    "cruise",
+    "reviews",
+    "data-extraction"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "A Node.js scraper for extracting cruise ship reviews and information",
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}

@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Cache
+.cache/
+
+# Output data
+output/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+/tmp/
+notes.txt
